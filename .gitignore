@@ -1,0 +1,8 @@
+node_modules/
+*.log
+server.pid
+.DS_Store
+/tmp/
+/uploads/
+/new_uploads/
+
